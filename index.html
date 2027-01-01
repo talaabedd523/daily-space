@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Daily space</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self';style-src 'self' 'unsafe-inline';font-src 'self';img-src 'self' blob: data:;media-src blob:;connect-src 'self';worker-src 'self';base-uri 'none';form-action 'none'">
+<meta name="theme-color" content="#0b080c">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Daily space">
+<!-- No web manifest on purpose: iOS then saves the full private link with the icon. -->
+<link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="lock"></div>
+<div id="app" hidden><main id="page"></main><button class="fab" id="fab" data-a="new" aria-label="Add a to-do, deadline or meeting"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><nav id="nav" aria-label="Pages"></nav></div>
+<dialog id="sheet"></dialog>
+<dialog id="letter" aria-label="Letter"></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="crypto.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

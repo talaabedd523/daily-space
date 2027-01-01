@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Studio</title>
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self';style-src 'self' 'unsafe-inline';font-src 'self';img-src 'self' blob:;media-src blob:;connect-src 'self' https://api.github.com;base-uri 'none';form-action 'none'">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="app.css">
+<style>
+.card{background:var(--up);border-radius:20px;padding:16px;margin-top:12px;display:grid;gap:10px}
+.card .link{justify-self:start}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.grid img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px;background:var(--up2)}
+#bar{position:fixed;left:0;right:0;bottom:0;background:#120d14;border-top:1px solid var(--line);padding:12px max(18px,calc(50% - 292px)) calc(12px + env(safe-area-inset-bottom))}
+#bar .btn:disabled{opacity:.5}ol{margin:0;padding-left:22px}ol li{margin:8px 0}
+</style>
+</head>
+<body><main id="page"></main><div id="bar" hidden><div class="between"><span id="state" role="status" class="small"></span><button class="btn" id="publish">Send to the app</button></div></div>
+<script src="crypto.js"></script><script src="studio.js"></script></body>
+</html>
